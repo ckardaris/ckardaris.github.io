@@ -1,0 +1,28 @@
+---
+layout: default
+permalink: /blog/2026/11/30/itfd-welcome/comments
+title: "In the Fox's Den: Welcome - Comments"
+nav: Blog
+feed:
+  url: /blog/2026/11/30/itfd-welcome/comments
+  title: "Comments on 'In the Fox's Den: Welcome'"
+---
+<div class="blog-subtitle">
+subscribe to this <a href="/blog/2026/11/30/itfd-welcome/comments.xml">feed</a>
+</div>
+^^^
+
+<div class="blog-subpage-title">Comments on <a href="/blog/2026/11/30/itfd-welcome">In the Fox's Den: Welcome</a>:</div>
+
+
+
+{% assign selected_comments = "" | split: "" %}
+{% assign comments = site.data.comments | where_exp: "comment", "selected_comments contains comment.id" %}
+
+{% include comments.html
+        comments=comments
+        top=false
+        context=true
+        post=false
+        flatten=false
+%}

@@ -1,0 +1,34 @@
+---
+layout: post
+extra_tags: in-the-foxs-den programming
+title_prefix: "In the Fox's Den: "
+---
+{% assign svg = "assets/all-firefox-mascot-svg/firefox-mascot-" | append: page.logo | append: "-rgb.svg"  %}
+{%- capture svg_markup -%}{% include {{ svg }} %}{%- endcapture -%}
+{%- capture svg_open -%}<svg style="display: block; height: 10em; width: auto; max-width: 100%;"{%- endcapture -%}
+<div class="top-section" style="display: flex; flex-direction: column; align-items: center;">
+  {{ svg_markup | replace_first: "<svg", svg_open }}
+  <div style="font-style: italic; text-align: center;">
+    Kit<sup id="fnref:kit"><a class="footnote" href="#fn:kit" rel="footnote" role="doc-noteref">*</a></sup> {{ page.kit }}
+  </div>
+</div>
+
+{{content}}
+
+<div class="call-to-action-separator"></div>
+<div class="call-to-action">
+<b>Did you like this post?</b><br>
+It is
+{% if page.series_start %}
+the start
+{% else %}
+part
+{% endif %}
+of a series of posts that aim to explore the Firefox source code. Check them out
+<a href="/blog/tags/in-the-foxs-den">here</a>.
+</div>
+<div class="disclaimer">
+<sup id="fn:kit">*</sup>Kit is a trademark of Mozilla.org in the US and other countries.
+This is an unofficial blog not endorsed or sponsored by, or otherwise affiliated with, Mozilla.
+<a class="reversefootnote" href="#fnref:kit" role="doc-backlink">↩</a>
+</div>

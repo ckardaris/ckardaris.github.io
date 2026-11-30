@@ -13,11 +13,15 @@ on
   <div class="post-content e-content" itemprop="articleBody">
     {{ content }}
   </div>
-
-  {%- if page.tags.size > 0 -%}
+  {%- assign tags = page.tags -%}
+  {%- assign extra_tags = layout.extra_tags | split: " " -%}
+  {%- if layout.extra_tags -%}
+    {%- assign tags = tags | concat: extra_tags | uniq -%}
+  {%- endif -%}
+  {%- if tags.size > 0 -%}
   <div class="tags">
     Tags:
-    {% for tag in page.tags %}
+    {% for tag in tags %}
       <a href="/blog/tags/{{tag}}" class="tag">{{ tag }}</a>
     {% endfor %}
   </div>
