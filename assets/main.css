@@ -362,6 +362,33 @@ h3 {
 }
 
 /**
+ *  General
+ */
+.top-section {
+  border-bottom: 1px solid #e8e8e8;
+  padding-bottom: 15px;
+}
+
+.call-to-action-separator {
+  border-bottom: 1px solid #e8e8e8;
+}
+
+.call-to-action {
+  border-top: 1px solid #e8e8e8;
+  margin-top: 22.5px;
+  padding: 15px 7.5px;
+  background-color: #f4eddc;
+  border: 0.15em solid #914d08;
+}
+
+.disclaimer {
+  border-top: 1px solid #e8e8e8;
+  padding: 15px 0;
+  font-style: italic;
+  font-size: 0.8em;
+}
+
+/**
  *  Footnotes
  */
 .footnotes {
