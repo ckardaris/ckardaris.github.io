@@ -5,6 +5,12 @@ tags: programming website
 description: My website comments setup using email as the backend.
 ---
 
+<div class="call-to-action">
+Update 2026-12-01:<br>
+Due to insufficient encouragement (i.e. low amount of comments via email), I have decided to abandon
+this experiment and try a different approach using giscus.
+</div>
+
 Not all blogs support commenting.
 Initially, I considered doing without them.
 There are many places where one may share an article or blog post and start a discussion.
