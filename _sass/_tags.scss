@@ -5,6 +5,8 @@
   padding-top: $spacing-unit * 0.5;
   padding-bottom: $spacing-unit * 0.5;
   border-top: $line;
+  border-bottom: $line;
+  margin-bottom: 1em;
 }
 
 .tag, #tag-cloud > a {
