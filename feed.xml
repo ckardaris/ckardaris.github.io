@@ -1,4 +1,101 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://ckardaris.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://ckardaris.com/" rel="alternate" type="text/html" /><updated>2026-11-30T21:19:19+00:00</updated><id>https://ckardaris.com/feed.xml</id><title type="html">Charalampos Kardaris’ blog</title><author><name>Charalampos Kardaris</name></author><entry><title type="html">In the Fox’s Den: Welcome</title><link href="https://ckardaris.com/blog/2026/11/30/itfd-welcome.html" rel="alternate" type="text/html" title="In the Fox’s Den: Welcome" /><published>2026-11-30T00:00:00+00:00</published><updated>2026-11-30T00:00:00+00:00</updated><id>https://ckardaris.com/blog/2026/11/30/itfd-welcome</id><content type="html" xml:base="https://ckardaris.com/blog/2026/11/30/itfd-welcome.html"><![CDATA[<p>A common question in various online spaces among aspiring open source software contributors is:</p>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://ckardaris.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://ckardaris.com/" rel="alternate" type="text/html" /><updated>2026-12-01T18:14:40+00:00</updated><id>https://ckardaris.com/feed.xml</id><title type="html">Charalampos Kardaris’ blog</title><author><name>Charalampos Kardaris</name></author><entry><title type="html">In the Fox’s Den: First build</title><link href="https://ckardaris.com/blog/2026/12/01/itfd-first-build.html" rel="alternate" type="text/html" title="In the Fox’s Den: First build" /><published>2026-12-01T00:00:00+00:00</published><updated>2026-12-01T00:00:00+00:00</updated><id>https://ckardaris.com/blog/2026/12/01/itfd-first-build</id><content type="html" xml:base="https://ckardaris.com/blog/2026/12/01/itfd-first-build.html"><![CDATA[<p>The first step if you wish to contribute to an open-source project is to get the source code,
+manage to build it locally and execute it on your machine.</p>
+
+<p>For smaller projects, this is usually not very complicated, although — sometimes — installing the
+necessary development requirements can be tricky<sup id="fnref:1"><a href="#fn:1" class="footnote" rel="footnote" role="doc-noteref">1</a></sup>.
+Bigger projects often offer a “bootstrap” script that contains the necessary logic to fetch
+the sources, install dependencies and build the program/application.</p>
+
+<p>This is the case for <em>Firefox</em> and its <code class="language-plaintext highlighter-rouge">bootstrap.py</code> script.</p>
+
+<p>I followed the instructions in the <a href="https://firefox-source-docs.mozilla.org/setup/linux_build.html#bootstrap-a-copy-of-the-firefox-source-code">Firefox Source
+Docs</a>
+and ran the following commands in the terminal:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>curl <span class="nt">-LO</span> https://raw.githubusercontent.com/mozilla-firefox/firefox/refs/heads/main/python/mozboot/bin/bootstrap.py
+python3 bootstrap.py
+</code></pre></div></div>
+
+<p>The sources were pulled from <em>GitHub</em> and, finally, I was prompted to configure the build version.</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Please choose the version of Firefox you want to build:
+  1. Firefox for Desktop Artifact Mode [default]
+  2. Firefox for Desktop
+  3. GeckoView/Firefox for Android Artifact Mode
+  4. GeckoView/Firefox for Android
+  5. SpiderMonkey JavaScript engine
+</code></pre></div></div>
+
+<p>Per the <code class="language-plaintext highlighter-rouge">bootstrap.py</code> output:</p>
+
+<blockquote>
+  <p>Artifact builds download prebuilt C++ components rather than building them locally.
+Artifact builds are faster!</p>
+
+  <p>Artifact builds are recommended for people working on Firefox or Firefox for Android frontends, or
+the GeckoView Java API.
+They are unsuitable for those working on C++ code.</p>
+</blockquote>
+
+<p>For this first contact with the <em>Firefox</em> source code, I went with the default option (i.e. artifact
+mode).</p>
+
+<p>A new <code class="language-plaintext highlighter-rouge">firefox</code> directory was created and after entering it, I was ready to build and run <em>Firefox</em>.
+The commands are straightforward and self-explanatory, and I only needed to use <code class="language-plaintext highlighter-rouge">mach</code><sup id="fnref:2"><a href="#fn:2" class="footnote" rel="footnote" role="doc-noteref">2</a></sup>.</p>
+
+<p>I ran:</p>
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>./mach build
+./mach run
+</code></pre></div></div>
+<p>and that was it<sup id="fnref:3"><a href="#fn:3" class="footnote" rel="footnote" role="doc-noteref">3</a></sup>.</p>
+
+<p>A window running a locally built <em>Firefox Nightly</em> popped up on my screen and I could browse the
+web normally with all the latest features that the <em>Firefox</em> community has implemented.
+The bleeding edge of <em>Firefox</em> at my fingertips.</p>
+
+<div class="responsive-image " style="text-align: center">
+  
+  
+  <a href="/assets/images/2026-12-01-itdf-first-build.png" aria-label="Open photo: Firefox Nightly home page">
+    <picture>
+      <source type="image/avif" srcset="/assets/responsive/images/240.2026-12-01-itdf-first-build.png.avif 240w,
+/assets/responsive/images/400.2026-12-01-itdf-first-build.png.avif 400w,
+/assets/responsive/images/800.2026-12-01-itdf-first-build.png.avif 800w,
+/assets/responsive/images/1200.2026-12-01-itdf-first-build.png.avif 1200w,
+/assets/responsive/images/1596.2026-12-01-itdf-first-build.png.avif 1596w,
+" sizes="min(calc(100vw - 60px), 800px)" />
+
+      <img src="/assets/images/2026-12-01-itdf-first-build.png" alt="Firefox Nightly home page" />
+    </picture>
+  </a>
+
+  
+</div>
+
+<p>What’s next? Everything is set up to make some changes and observe their effects.</p>
+
+<p>Stay tuned.</p>
+<div class="footnotes" role="doc-endnotes">
+  <ol>
+    <li id="fn:1">
+      <p>For my projects I have settled on using <a href="https://gitlab.com/ckardaris/klisi/-/blob/main/flake.nix">Nix
+Flakes</a>, since I believe they solve
+most of the pain points. <a href="#fnref:1" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
+    </li>
+    <li id="fn:2">
+      <p><a href="https://firefox-source-docs.mozilla.org/mach/index.html">Mach</a> is a generic command
+dispatcher for the command line.
+During <em>Firefox</em> development it is used to build the project, lint the source code, run the
+tests and run the generated executable.
+It has many more subcommands that I have yet to explore. <a href="#fnref:2" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
+    </li>
+    <li id="fn:3">
+      <p>Shout-out to all the people who have worked to make sure that the “bootstrapping” process is
+smooth.
+Apart from some <em>Python</em> version inconsistencies, everything else went without any problem. <a href="#fnref:3" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
+    </li>
+  </ol>
+</div>]]></content><author><name>Charalampos Kardaris</name></author><category term="blog" /><category term="in-the-foxs-den" /><category term="programming" /><summary type="html"><![CDATA[How to run the first build of Firefox from scratch.]]></summary></entry><entry><title type="html">In the Fox’s Den: Welcome</title><link href="https://ckardaris.com/blog/2026/11/30/itfd-welcome.html" rel="alternate" type="text/html" title="In the Fox’s Den: Welcome" /><published>2026-11-30T00:00:00+00:00</published><updated>2026-11-30T00:00:00+00:00</updated><id>https://ckardaris.com/blog/2026/11/30/itfd-welcome</id><content type="html" xml:base="https://ckardaris.com/blog/2026/11/30/itfd-welcome.html"><![CDATA[<p>A common question in various online spaces among aspiring open source software contributors is:</p>
 
 <blockquote>
   <p>What project should I contribute to?</p>
@@ -30,7 +127,7 @@ directly affect your success rate with some codebases compared to others.</p>
 <p>For me, these two questions have lately found a point of confluence.</p>
 
 <blockquote>
-  <p>Firefox</p>
+  <p>Firefox.</p>
 </blockquote>
 
 <p>I have been using Firefox as my main browser for many years now and I would like to contribute to
@@ -748,140 +845,4 @@ hash</em>. <a href="#fnref:8" class="reversefootnote" role="doc-backlink">&#861
       <p>Root messages, of course, do not set this value. <a href="#fnref:9" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
     </li>
   </ol>
-</div>]]></content><author><name>Charalampos Kardaris</name></author><category term="blog" /><category term="programming" /><category term="website" /><summary type="html"><![CDATA[My website comments setup using email as the backend.]]></summary></entry><entry><title type="html">Techrastination</title><link href="https://ckardaris.com/blog/2026/01/10/techrastination.html" rel="alternate" type="text/html" title="Techrastination" /><published>2026-01-10T00:00:00+00:00</published><updated>2026-01-10T00:00:00+00:00</updated><id>https://ckardaris.com/blog/2026/01/10/techrastination</id><content type="html" xml:base="https://ckardaris.com/blog/2026/01/10/techrastination.html"><![CDATA[<p>Have I made up a new word?
-How do technology and procrastination go together?</p>
-
-<p>Hacking with <strong><em>technology</em></strong> and <strong><em>procrastination</em></strong> may seem unrelated, but I believe that in
-tandem they paint an accurate picture of how lots of people, myself included, interact with
-technology in their free time.</p>
-
-<p>When I am referring to <em>hacking</em>, I intend to convey the original meaning.
-Wikipedia<sup id="fnref:1"><a href="#fn:1" class="footnote" rel="footnote" role="doc-noteref">1</a></sup> phrases it quite nicely.</p>
-
-<blockquote>
-  <p>The act of engaging in activities (such as programming or other media) in a spirit of playfulness
-and exploration is termed hacking. However, the defining characteristic of a hacker is not the
-activities performed themselves (e.g. programming), but how it is done and whether it is
-exciting and meaningful.</p>
-</blockquote>
-
-<p>The key words in the above segment are: <em>playfulness</em>, <em>exploration</em>, <em>excitement</em>,
-<em>meaningfulness</em>.
-I will come back to them shortly.</p>
-
-<p>I guess most people are at least vaguely familiar with <strong><em>procrastination</em></strong>.
-Let’s not mention any definition containing the words <em>laziness</em> or <em>carelessness</em>.
-I prefer to keep it nice and neutral<sup id="fnref:2"><a href="#fn:2" class="footnote" rel="footnote" role="doc-noteref">2</a></sup>.</p>
-
-<blockquote>
-  <p>The act of procrastinating; putting off or delaying or deferring an action to a later time.</p>
-</blockquote>
-
-<p>And if you are interested in the actual etymology, it can get a little more fun<sup id="fnref:3"><a href="#fn:3" class="footnote" rel="footnote" role="doc-noteref">3</a></sup>.</p>
-
-<blockquote>
-  <p>From Latin prōcrāstinātiō, from prōcrāstinō (“procrastinate”), from prō + crāstinus (“of
-tomorrow”), from crās (“tomorrow”).</p>
-</blockquote>
-
-<p>What is <strong><em>techrastination</em></strong> then? I will try to give a definition of my own.</p>
-
-<blockquote>
-  <p>The act of procrastinating by focusing on the technology associated with an activity rather than
- focusing on the activity itself.</p>
-</blockquote>
-
-<p>You may have an idea where I am going with this. I am gonna give some examples anyway.</p>
-
-<p>The first one is quite relevant.</p>
-
-<p>It’s when you spend hours upon hours tinkering with your blog, fixing the theme, checking the fonts,
-trying to perfect the alignment of CSS elements and the margins of your titles and subtitles, yet
-you are not working towards creating actual blog posts<sup id="fnref:4"><a href="#fn:4" class="footnote" rel="footnote" role="doc-noteref">4</a></sup>.</p>
-
-<p>It is also when you constantly rework your configuration files and scripts to increase your
-productivity, when you are not actually working on something that you need to be productive in.</p>
-
-<p>Or when you are more interested in the technologies you are using – programming language, stack,
-tools – and you like to engage in heated arguments with people about them, instead of just focusing
-on the actual target at hand, whatever that may be.</p>
-
-<p>It would be safe to assume that we can think of many more similar examples.</p>
-
-<p>I admit I have been <em>guilty</em> of all these to a lesser or greater degree.</p>
-
-<p>But, is guilty the right word?
-Should there be a negative tone when we are describing such activity?
-Shouldn’t we <em>always</em> try to be as productive as possible?</p>
-
-<p><strong>Not really.</strong></p>
-
-<p>Let’s go back to the key words of the <em>hacking</em> definition above.</p>
-
-<p><strong>Playfulness</strong>.
-Play is not just for kids.
-Having some amount of play in our lives is <a href="https://www.psych.on.ca/Public/Blog/2025/Playfulness-and-Play-for-Adults">beneficial to our
-well-being</a>.
-This matches my experience while <em>hacking</em>. When friends or family ask me how I find satisfaction
-from my computer projects, I usually respond that it feels like playing.</p>
-
-<p><strong>Exploration</strong>.
-It is said that repetition is the mother of learning, but I believe that exploration is an equally
-important part of knowledge acquisition.
-We don’t have to constantly innovate.
-But we must test the limits of our knowledge to expand it and savor its benefits in the form of
-<a href="https://psychologyfanatic.com/gaining-knowledge/">personal and professional growth</a>.</p>
-
-<p><strong>Excitement</strong>.
-Who involved with programming and technology in general has not felt immense satisfaction after
-completing a task?
-Or even without completing it.
-Completing the task is not even a requirement.
-Being <em>in the flow</em> comes with its own set of satisfying emotions.
-The actual end product does not hold all value.
-It may not even be that useful, if we were to strictly evaluate it.
-But this excitement is very important.
-It encourages further exploration that leads to more play that leads to more excitement.</p>
-
-<p><strong>Meaningfulness</strong>.
-Now we are entering tricky territory.
-So far I have argued that engaging in <em>techrastinating</em> activities can be useful without the need
-to find an actual meaning.
-That statement does not have to be betrayed.
-The actual meaning does not derive from the usefulness of an activity. It comes from the effect it
-has on the acting individual.
-If an activity satisfies us, then it is meaningful.</p>
-
-<p>All this sounds extremely positive. What about the dark side? I would argue that the dark side is
-not strictly related to technology activities. Any activity can have a negative impact, when it is
-exercised without measure and it begins to affect other parts of our life (e.g. relationships or health).
-A general balance should always be maintained.</p>
-
-<p>To sum it all up, hacking with your computer, or actively engaging with technology in general, does
-not need to have a purpose.
-The experience itself can be immensely rewarding and there are real benefits to be had, even if not
-immediately visible to the naked eye.</p>
-
-<p>Whether the word sticks or not, if I had to give one piece of advice, it would be the following.</p>
-
-<blockquote>
-  <p>Do not worry about the outcome. <strong><em>Techrastinate</em></strong>.</p>
-</blockquote>
-<div class="footnotes" role="doc-endnotes">
-  <ol>
-    <li id="fn:1">
-      <p>See <a href="https://en.wikipedia.org/wiki/Hacker_culture">hacker culture</a>. <a href="#fnref:1" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
-    </li>
-    <li id="fn:2">
-      <p>You can check out some more definitions <a href="https://www.wordnik.com/words/procrastination">here</a>.
-The basic theme is the same anyway. <a href="#fnref:2" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
-    </li>
-    <li id="fn:3">
-      <p>Who says that about etymology? Well, people like me. <a href="#fnref:3" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
-    </li>
-    <li id="fn:4">
-      <p>With the post you are currently reading I am resetting once again the procrastination counter.
-<span class="color-magenta" style="font-weight:bold">Success</span>. <a href="#fnref:4" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
-    </li>
-  </ol>
-</div>]]></content><author><name>Charalampos Kardaris</name></author><category term="blog" /><category term="life" /><category term="programming" /><category term="technology" /><summary type="html"><![CDATA[When hacking meets procrastination]]></summary></entry></feed>
+</div>]]></content><author><name>Charalampos Kardaris</name></author><category term="blog" /><category term="programming" /><category term="website" /><summary type="html"><![CDATA[My website comments setup using email as the backend.]]></summary></entry></feed>

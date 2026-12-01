@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Begin Jekyll SEO tag v2.8.0 -->
+<title>In the Fox’s Den: First build | Charalampos Kardaris</title>
+<meta name="generator" content="Jekyll v4.4.1">
+<meta property="og:title" content="In the Fox’s Den: First build">
+<meta name="author" content="Charalampos Kardaris">
+<meta property="og:locale" content="en_US">
+<meta name="description" content="How to run the first build of Firefox from scratch.">
+<meta property="og:description" content="How to run the first build of Firefox from scratch.">
+<link rel="canonical" href="https://ckardaris.com/blog/2026/12/01/itfd-first-build.html">
+<meta property="og:url" content="https://ckardaris.com/blog/2026/12/01/itfd-first-build.html">
+<meta property="og:site_name" content="Charalampos Kardaris">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-01T00:00:00+00:00">
+<meta name="twitter:card" content="summary">
+<meta property="twitter:title" content="In the Fox’s Den: First build">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Charalampos Kardaris"},"dateModified":"2026-12-01T00:00:00+00:00","datePublished":"2026-12-01T00:00:00+00:00","description":"How to run the first build of Firefox from scratch.","headline":"In the Fox’s Den: First build","mainEntityOfPage":{"@type":"WebPage","@id":"https://ckardaris.com/blog/2026/12/01/itfd-first-build.html"},"url":"https://ckardaris.com/blog/2026/12/01/itfd-first-build.html"}</script>
+<!-- End Jekyll SEO tag -->
+<link rel="stylesheet" href="/assets/main.css">
+<link type="application/atom+xml" rel="alternate" href="https://ckardaris.com/feed.xml" title="Charalampos Kardaris">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon16.png">
+  <link rel="manifest" href="/site.webmanifest">
+</head>
+<body>
+<main class="page-content" aria-label="Content">
+  <div class="wrapper">
+    <header class="post-header">
+      <h1 class="post-title p-name" itemprop="name headline">In the Fox's Den: First build</h1></header><div class="post-meta">
+        <time class="dt-published" datetime="2026-12-01T00:00:00+00:00" itemprop="datePublished">2026-12-01
+</time>
+on
+<a href="/blog">Charalampos Kardaris's blog</a>, view <a href="#comments">comments</a>
+
+      </div>
+<article class="post h-entry" itemscope itemtype="http://schema.org/BlogPosting">
+
+  <div class="post-content e-content" itemprop="articleBody">
+    <div class="top-section" style="display: flex; flex-direction: column; align-items: center;">
+  <svg style="display: block; height: 10em; width: auto; max-width: 100%;" viewbox="0 0 1501.47 1830.35" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><lineargradient id="linear-gradient" gradientunits="userSpaceOnUse" x1="615.9" x2="1120.2" y1="175.01" y2="734.82"><stop offset=".05" stop-color="#ffbb0d"></stop><stop offset=".13" stop-color="#fdb10b"></stop><stop offset=".28" stop-color="#fa9608"></stop><stop offset=".46" stop-color="#f46c03"></stop><stop offset=".56" stop-color="#f14f00"></stop><stop offset=".74" stop-color="#ef3c18"></stop><stop offset="1" stop-color="#ee1d42"></stop></lineargradient><lineargradient id="linear-gradient-2" gradienttransform="matrix(.88555583 .46453296 -.46453296 .88555583 1659.65 3.9)" gradientunits="userSpaceOnUse" x1="-404.34" x2="-35.8" y1="843.06" y2="2373.36"><stop offset="0" stop-color="#f14f00"></stop><stop offset=".09" stop-color="#fa9f03"></stop><stop offset=".28" stop-color="#f36600"></stop><stop offset=".38" stop-color="#f14f00"></stop><stop offset="1" stop-color="#ed0b5b"></stop></lineargradient><clippath id="clippath"><path d="m800.18 724.89c83.97-43.95 182.29 24.94 169.7 118.88-4.63 34.55-13.76 74.59-30.85 116.33-49.57 121.08-103.92 219.42-120.59 319.51-16.67 100.08-67.45 296.69-128.43 344.63s-120.14 11.39-97.71-51.26c11.64-32.53 52.35-52.35 79.67-86.17 16.26-20.13 25.55-32.9 32.13-144.39 3.42-57.91-23.25-199.8-22.3-332.97.96-133.17 36.23-240.72 116-283.3.8-.43 1.59-.85 2.39-1.26z"></path></clippath><lineargradient id="linear-gradient-3" gradientunits="userSpaceOnUse" x1="709.71" x2="727.63" y1="921.85" y2="1654.36"><stop offset="0" stop-color="#db2355" stop-opacity="0"></stop><stop offset=".54" stop-color="#db2355"></stop><stop offset=".84" stop-color="#bf1f58"></stop><stop offset="1" stop-color="#8a1652"></stop></lineargradient><lineargradient id="linear-gradient-4" gradientunits="userSpaceOnUse" x1="800.86" x2="1128.62" y1="484.02" y2="1614.91"><stop offset="0" stop-color="#f14f00"></stop><stop offset=".3" stop-color="#fa9f03"></stop><stop offset=".59" stop-color="#f14f00"></stop><stop offset="1" stop-color="#ed0b5b"></stop></lineargradient><clippath id="clippath-1"><path d="m1231.6 1201.91c-26.65-97.9-29.29-208.71-41.64-338.96-2.46-25.89-7-50.04-12.69-72.13 0-.03-.01-.07-.02-.1-20.14-95.8-69.53-242.03-255.01-241.72-165.21.28-298.37 142.78-330.41 212.34l323.08 397.33s45.75-54.03 66.24-140.27c1.29 2.58 2.6 5.16 3.93 7.75 61.02 118.37 158.98 282.86 174.62 338.73 19.52 69.72 17.28 102.6 14.32 136.65-2.32 26.71-14.99 43.39-16.65 61.94-1.94 21.68 14.87 33.32 41.81 33.68 29.03.39 48.77-6.97 59.23-39.48 17.03-52.99 3.19-245.51-26.82-355.74z"></path></clippath><radialgradient id="radial-gradient" cx="1095.99" cy="261" fx="1320.81" fy="-79.09" gradienttransform="matrix(1.17 0 0 2.16 -1.86 373.76)" gradientunits="userSpaceOnUse" r="407.68"><stop offset=".15" stop-color="#ed0b5b"></stop><stop offset=".17" stop-color="#ed1749"></stop><stop offset=".22" stop-color="#ef2f29"></stop><stop offset=".27" stop-color="#f04012"></stop><stop offset=".31" stop-color="#f04b04"></stop><stop offset=".35" stop-color="#f14f00"></stop><stop offset=".39" stop-color="#f15000" stop-opacity=".97"></stop><stop offset=".45" stop-color="#f15500" stop-opacity=".9"></stop><stop offset=".51" stop-color="#f25c00" stop-opacity=".79"></stop><stop offset=".58" stop-color="#f36700" stop-opacity=".62"></stop><stop offset=".66" stop-color="#f57500" stop-opacity=".41"></stop><stop offset=".74" stop-color="#f68500" stop-opacity=".16"></stop><stop offset=".79" stop-color="#f89000" stop-opacity="0"></stop></radialgradient><lineargradient id="linear-gradient-5" gradienttransform="matrix(.99727599 .07376038 -.07376038 .99727599 88.34 -87.5)" x1="1189.24" x2="1203.14" xlink:href="#linear-gradient-3" y1="1033.8" y2="1601.88"></lineargradient><lineargradient id="linear-gradient-6" gradientunits="userSpaceOnUse" x1="710.41" x2="806.44" y1="916.17" y2="1602.54"><stop offset="0" stop-color="#fa9f03"></stop><stop offset=".17" stop-color="#f78902"></stop><stop offset=".54" stop-color="#f25f00"></stop><stop offset=".73" stop-color="#f14f00"></stop><stop offset="1" stop-color="#ed0b5b"></stop></lineargradient><lineargradient id="linear-gradient-7" gradientunits="userSpaceOnUse" x1="929.6" x2="923.32" y1="1071.24" y2="1571.24"><stop offset=".11" stop-color="#f14f00"></stop><stop offset=".26" stop-color="#f15300"></stop><stop offset=".43" stop-color="#f26100"></stop><stop offset=".61" stop-color="#f57800"></stop><stop offset=".65" stop-color="#f67e00"></stop><stop offset=".66" stop-color="#f67e00" stop-opacity=".97"></stop><stop offset=".69" stop-color="#f67e00" stop-opacity=".89"></stop><stop offset=".71" stop-color="#f67e00" stop-opacity=".75"></stop><stop offset=".74" stop-color="#f67e00" stop-opacity=".57"></stop><stop offset=".78" stop-color="#f67e00" stop-opacity=".33"></stop><stop offset=".81" stop-color="#f67e00" stop-opacity=".04"></stop><stop offset=".81" stop-color="#f67e00" stop-opacity="0"></stop></lineargradient><lineargradient id="linear-gradient-8" gradienttransform="matrix(-.08791335 1.56753668 1.11824273 .06271526 -7798.75 -3560.59)" gradientunits="userSpaceOnUse" x1="2081.42" x2="2082.65" y1="7864.64" y2="8108.19"><stop offset="0" stop-color="#ffcb00"></stop><stop offset=".1" stop-color="#ffc900" stop-opacity=".98"></stop><stop offset=".22" stop-color="#ffc600" stop-opacity=".93"></stop><stop offset=".33" stop-color="#ffc000" stop-opacity=".85"></stop><stop offset=".45" stop-color="#ffb800" stop-opacity=".73"></stop><stop offset=".57" stop-color="#ffae00" stop-opacity=".57"></stop><stop offset=".7" stop-color="#ffa200" stop-opacity=".38"></stop><stop offset=".82" stop-color="#ff9300" stop-opacity=".16"></stop><stop offset=".9" stop-color="#ff8900" stop-opacity="0"></stop></lineargradient><lineargradient id="linear-gradient-9" gradienttransform="matrix(-.99422612 .10730528 .10730528 .99422612 1190.1 -82.21)" gradientunits="userSpaceOnUse" x1="633.76" x2="1021.67" y1="825.48" y2="1828.18"><stop offset="0" stop-color="#f14f00" stop-opacity="0"></stop><stop offset=".28" stop-color="#f14f00"></stop><stop offset="1" stop-color="#ed0b5b"></stop></lineargradient><clippath id="clippath-2"><path d="m547.21 918.62c-37.12 10.38-46.77 44.76-53.31 82.74-22.98 133.33-6.15 290.81-52.36 459.66-31.98 116.88-105.26 176.98-69.79 209.97 35.48 32.99 93.6-3.2 130.27-95.54s106.08-246.67 124.76-319.88c8.8-34.48 22.79-77.13 35.14-112.62 16.54-47.54 20.01-98.63 10.04-147.96-11.5-56.87-68.88-92-124.76-76.37z"></path></clippath><lineargradient id="linear-gradient-10" gradienttransform="matrix(.99732724 .07306413 -.07306413 .99732724 259.26 -38.5)" x1="342.44" x2="330.62" xlink:href="#linear-gradient-3" y1="1063.65" y2="1699"></lineargradient><lineargradient id="linear-gradient-11" gradientunits="userSpaceOnUse" x1="464.51" x2="896.83" y1="1909.06" y2="66.92"><stop offset=".29" stop-color="#f14f00"></stop><stop offset=".33" stop-color="#f15400"></stop><stop offset=".38" stop-color="#f36500"></stop><stop offset=".43" stop-color="#f67f01"></stop><stop offset=".48" stop-color="#fa9f03"></stop><stop offset=".52" stop-color="#f99702"></stop><stop offset=".58" stop-color="#f68201"></stop><stop offset=".65" stop-color="#f25f00"></stop><stop offset=".67" stop-color="#f14f00"></stop><stop offset=".95" stop-color="#ed0b5b"></stop></lineargradient><clippath id="clippath-3"><path d="m683.67 766.12s-10.56-76.25-19.37-123.65c-10.95-58.9-66.77-74.68-98.35-20.82-33.6 57.31-50.26 101.29-77.47 153.95-24.98 48.36-45.14 67.56-74.81 65.52-46.96-3.22-65.74-7.27-71.56 11.93-4.87 16.07 37.35 35.99 33.87 43.44-1.62 3.47-7.6 3.08-13.6 2.22-3.08-.45-6.15-1.03-9.19-1.69-21.59-4.73-30.44-1.29-34.11 11.09-3.12 10.55 2.52 23.31 29.24 43.35 9.29 6.97 12.25 13.74-4.1 8.62-26.24-8.22-38.53 23.47 3.33 54.87 9.29 6.97 24.49 15.28 53.99 37.17 36 26.71 40.3 38.11 94.06 84.77 41.03 35.61 97.97 54.77 144.42 57.1 63.19 3.16 112.26-13.16 168-32.52 82.32-28.58 98.51-25.44 155.58-37.35 21.81-4.55 44.1-7.63 43.95-23.7-.1-10.67-8.24-18.86-17.02-24.6-3.38-2.21-1.64-7.47 2.38-7.18 22.14 1.57 51.76.2 53.25-18.02 1.37-16.72-20.59-28.48-39.67-35.49-3.92-1.44-3.16-7.17.99-7.56 13.19-1.25 26.52-5.09 28.7-15.29 4.67-21.83-27.86-29.2-48.87-52.11-20.39-22.23-32.43-40.21-38.32-92.68-5.83-51.84-11.65-94.69-18.79-165.92-6.71-66.95-53.72-82.77-95.51-23.79-50 70.57-88.12 122.73-88.12 122.73s-19.48-11.6-62.05-14.6l-.85.22z"></path></clippath><radialgradient id="radial-gradient-2" cx="837.28" cy="703.15" gradienttransform="matrix(0 1.06 -1.11 0 1419.53 212.76)" gradientunits="userSpaceOnUse" r="127.77"><stop offset="0" stop-color="#ef4e00"></stop><stop offset="1" stop-color="#ef4e00" stop-opacity="0"></stop></radialgradient><radialgradient id="radial-gradient-3" cx="672.44" cy="915.71" gradienttransform="matrix(1 0 0 .93 0 75.34)" gradientunits="userSpaceOnUse" r="209.54"><stop offset="0" stop-color="#ff8d01"></stop><stop offset=".86" stop-color="#ff8d01" stop-opacity="0"></stop></radialgradient><lineargradient id="linear-gradient-12" gradientunits="userSpaceOnUse" x1="679.64" x2="582.11" y1="877.64" y2="1360.22"><stop offset=".14" stop-color="#fdd500"></stop><stop offset=".54" stop-color="#fba501" stop-opacity=".7"></stop><stop offset=".9" stop-color="#f57800" stop-opacity=".4"></stop></lineargradient><lineargradient id="linear-gradient-13" gradienttransform="matrix(.92868015 .37088163 -.37088163 .92868015 1319.55 -11.02)" gradientunits="userSpaceOnUse" x1="-253.97" x2="-258.52" y1="1168.43" y2="1413.03"><stop offset=".33" stop-color="#271aff"></stop><stop offset=".41" stop-color="#2c1bff"></stop><stop offset=".5" stop-color="#3c20ff"></stop><stop offset=".62" stop-color="#5728ff"></stop><stop offset=".74" stop-color="#7c32ff"></stop><stop offset=".86" stop-color="#ab40ff"></stop><stop offset=".99" stop-color="#e451ff"></stop><stop offset="1" stop-color="#e752ff"></stop></lineargradient><lineargradient id="linear-gradient-14" gradientunits="userSpaceOnUse" x1="522.33" x2="540.47" y1="1402.6" y2="1055.95"><stop offset="0" stop-color="#271aff"></stop><stop offset=".09" stop-color="#3e20ff"></stop><stop offset=".32" stop-color="#7932ff"></stop><stop offset=".54" stop-color="#a83fff"></stop><stop offset=".74" stop-color="#ca49ff"></stop><stop offset=".89" stop-color="#df4fff"></stop><stop offset="1" stop-color="#e752ff"></stop></lineargradient><radialgradient id="radial-gradient-4" cx="659.97" cy="1144.24" gradienttransform="matrix(0 1 -.81 0 1528.37 410.69)" gradientunits="userSpaceOnUse" r="76.99"><stop offset="0" stop-color="#f14f00"></stop><stop offset="1" stop-color="#f14f00" stop-opacity="0"></stop></radialgradient><lineargradient id="linear-gradient-15" gradientunits="userSpaceOnUse" x1="379.74" x2="464.42" y1="1925.8" y2="1353.93"><stop offset=".1" stop-color="#271aff"></stop><stop offset=".43" stop-color="#7e33ff"></stop><stop offset=".82" stop-color="#e752ff"></stop></lineargradient><lineargradient id="linear-gradient-16" gradienttransform="matrix(-1 0 0 -1 1905.5 3088.32)" gradientunits="userSpaceOnUse" x1="955.1" x2="949.83" y1="1342.86" y2="1794.59"><stop offset=".22" stop-color="#010766"></stop><stop offset=".72" stop-color="#3915b5"></stop></lineargradient><lineargradient id="linear-gradient-17" gradientunits="userSpaceOnUse" x1="839.16" x2="1230" y1="1395.79" y2="1906.3"><stop offset="0" stop-color="#271aff"></stop><stop offset=".12" stop-color="#4021ff"></stop><stop offset=".55" stop-color="#993bff"></stop><stop offset=".85" stop-color="#d14bff"></stop><stop offset="1" stop-color="#e752ff"></stop></lineargradient><lineargradient id="linear-gradient-18" gradientunits="userSpaceOnUse" x1="954.44" x2="949.53" y1="1466.58" y2="1196.46"><stop offset="0" stop-color="#271aff"></stop><stop offset=".1" stop-color="#4f25ff"></stop><stop offset=".25" stop-color="#8535ff"></stop><stop offset=".39" stop-color="#af41ff"></stop><stop offset=".52" stop-color="#cd4aff"></stop><stop offset=".62" stop-color="#e050ff"></stop><stop offset=".7" stop-color="#e752ff"></stop></lineargradient><lineargradient id="linear-gradient-19" gradientunits="userSpaceOnUse" x1="237.18" x2="239.65" y1="1633.24" y2="1711.48"><stop offset="0" stop-color="#010766"></stop><stop offset=".66" stop-color="#3915b5"></stop></lineargradient><lineargradient id="linear-gradient-20" gradientunits="userSpaceOnUse" x1="417.44" x2="418.16" y1="1629.08" y2="1707.36"><stop offset="0" stop-color="#010766"></stop><stop offset=".61" stop-color="#3915b5"></stop></lineargradient><lineargradient id="linear-gradient-21" gradientunits="userSpaceOnUse" x1="597.66" x2="596.88" y1="1631.35" y2="1709.62"><stop offset="0" stop-color="#010766"></stop><stop offset=".62" stop-color="#3915b5"></stop></lineargradient><lineargradient id="linear-gradient-22" gradientunits="userSpaceOnUse" x1="209.16" x2="332.79" y1="1485.25" y2="1054.64"><stop offset="0" stop-color="#271aff"></stop><stop offset=".17" stop-color="#652cff"></stop><stop offset=".35" stop-color="#9c3cff"></stop><stop offset=".5" stop-color="#c548ff"></stop><stop offset=".61" stop-color="#dd4fff"></stop><stop offset=".69" stop-color="#e752ff"></stop></lineargradient><lineargradient id="linear-gradient-23" gradienttransform="matrix(.99100657 -.13381322 .13381322 .99100657 -145.31 200.89)" gradientunits="userSpaceOnUse" x1="796.14" x2="760.19" y1="810.02" y2="897.45"><stop offset=".16" stop-color="#8e3499"></stop><stop offset=".88" stop-color="#0b1339"></stop></lineargradient><lineargradient id="linear-gradient-24" x1="621.29" x2="585.33" xlink:href="#linear-gradient-23" y1="730.39" y2="817.82"></lineargradient><clippath id="clippath-4"><path d="m1045.19 794.99c164.73 10.74 429.72-87.74 453-279.32 27.7-227.96-123.55-377.8-333.04-440.47-94.89-28.38-179.05-75.2-179.05-75.2s12.53 30.44 30.44 59.09 37.6 44.76 37.6 44.76-84.7-41.1-196.06-34.92c-193.38 10.74-336.97 85.54-465.53 196.96-161.15 139.66-315.13 146.82-315.13 146.82s219.35 155.07 530.89 72.71c466.1-123.22 532.67 88.44 418.08 174.39z"></path></clippath><radialgradient id="radial-gradient-5" cx="85.99" cy="417.26" gradientunits="userSpaceOnUse" r="512.57"><stop offset="0" stop-color="#ffe546"></stop><stop offset="1" stop-color="#ffe546" stop-opacity="0"></stop></radialgradient><path d="m1045.19 794.99c164.73 10.74 429.72-87.74 453-279.32 27.7-227.96-123.55-377.8-333.04-440.47-94.89-28.38-179.05-75.2-179.05-75.2s12.53 30.44 30.44 59.09 37.6 44.76 37.6 44.76-84.7-41.1-196.06-34.92c-193.38 10.74-336.97 85.54-465.53 196.96-161.15 139.66-315.13 146.82-315.13 146.82s219.35 155.07 530.89 72.71c466.1-123.22 532.67 88.44 418.08 174.39z" fill="url(#linear-gradient)"></path><path d="m800.18 724.89c83.97-43.95 182.29 24.94 169.7 118.88-4.63 34.55-13.76 74.59-30.85 116.33-49.57 121.08-103.92 219.42-120.59 319.51-16.67 100.08-67.45 296.69-128.43 344.63s-120.14 11.39-97.71-51.26c11.64-32.53 52.35-52.35 79.67-86.17 16.26-20.13 25.55-32.9 32.13-144.39 3.42-57.91-23.25-199.8-22.3-332.97.96-133.17 36.23-240.72 116-283.3.8-.43 1.59-.85 2.39-1.26z" fill="url(#linear-gradient-2)"></path><g clip-path="url(#clippath)"><path d="m843.3 1219.27c-8.46 10.12-16.32 20.26-20.74 27.76-13.01 22.11-35.91 49.93-35.91 49.93s-2.99-24.14-6.18-54.77-14.83-67.83-14.83-67.83-18.1 64.22-26.71 91.05c-8.89 27.69-17.81 43.35-17.81 43.35s-20.68-41.11-32.42-76.21c-1.68 38.17-3.63 69.86-5.68 91.47-5.49 57.75-55.91 180.13-78.33 242.79-22.42 62.65 36.74 99.2 97.71 51.26 60.98-47.94 111.75-244.55 128.43-344.63 3.01-18.06 7.26-36.06 12.47-54.15z" fill="url(#linear-gradient-3)"></path></g><path d="m1231.6 1201.91c-26.65-97.9-29.29-208.71-41.64-338.96-2.46-25.89-7-50.04-12.69-72.13 0-.03-.01-.07-.02-.1-20.14-95.8-69.53-242.03-255.01-241.72-165.21.28-298.37 142.78-330.41 212.34l323.08 397.33s45.75-54.03 66.24-140.27c1.29 2.58 2.6 5.16 3.93 7.75 61.02 118.37 158.98 282.86 174.62 338.73 19.52 69.72 17.28 102.6 14.32 136.65-2.32 26.71-14.99 43.39-16.65 61.94-1.94 21.68 14.87 33.32 41.81 33.68 29.03.39 48.77-6.97 59.23-39.48 17.03-52.99 3.19-245.51-26.82-355.74z" fill="url(#linear-gradient-4)"></path><g clip-path="url(#clippath-1)"><ellipse cx="1212.91" cy="799.98" fill="url(#radial-gradient)" rx="513.6" ry="953.45" transform="matrix(.63769291 -.77029069 .77029069 .63769291 -176.77 1224.16)"></ellipse><path d="m1230.55 1152.21c-4.79 15.36-9.14 31.23-10.43 41.73-3.28 26.61-13.83 62.81-13.83 62.81s-23.28-39.97-39.58-68.03c-16.29-28.06-33.71-40.86-33.71-40.86s8.06 68.38 8.51 97.83 2.57 53.9 2.57 53.9-36.94-46.36-61.22-74.94c15.32 38.8 27.47 71.24 34.92 93.45 19.35 57.7 22.24 196.04 27.05 265.45 4.81 69.42 78.6 79.99 117.98 8.72 39.38-71.26 5.03-280.99-21.47-383.95-4.7-18.26-8.19-36.96-10.81-56.13z" fill="url(#linear-gradient-5)"></path></g><path d="m467.73 1056.74s6.03 117.07 96.34 162.22c90.3 45.15 238.42 24.73 321.4-14.32s87.87-30.58 87.87-30.58l5.64-216.27-511.25 98.94z" fill="url(#linear-gradient-6)"></path><path d="m817.34 1121.81c91.74 75.48 110.71 466.06 110.71 466.06l106.84-13.16s-10.84-420.39-27.87-513.29z" fill="url(#linear-gradient-7)"></path><path d="m1020.61 143.52c-45.86-14.91-98.22-18.56-145.92 8.35-46.29 26.1-80.59 72.3-80.59 72.3s29.91-12.11 65.38-19.63c34.06-7.22 54.39-5.04 54.39-5.04s-18.46 6.4-45.75 21.4c-17.26 9.49-31.19 21.03-31.19 21.03s49.67-8.69 70.64-7.8c45.2 1.93 93.63 7.76 121.13 28.32 35.7 26.7 78.97 55.74 93.84 26.01 35.03-70.03-42.68-125.68-101.93-144.94z" fill="url(#linear-gradient-8)"></path><path d="m547.21 918.62c-37.12 10.38-46.77 44.76-53.31 82.74-22.98 133.33-6.15 290.81-52.36 459.66-31.98 116.88-105.26 176.98-69.79 209.97 35.48 32.99 93.6-3.2 130.27-95.54s106.08-246.67 124.76-319.88c8.8-34.48 22.79-77.13 35.14-112.62 16.54-47.54 20.01-98.63 10.04-147.96-11.5-56.87-68.88-92-124.76-76.37z" fill="url(#linear-gradient-9)"></path><g clip-path="url(#clippath-2)"><path d="m523.12 1394.35s9.46-36.44 10.17-69.05c.9-41.45-6.57-89.51-6.57-89.51s-18.82 32.4-41.63 70.86c-15.62 26.34-27.06 43.77-27.06 43.77l-1.98-105.3-2.13 5.06c-11.21 62.79-24.99 128.8-44.16 198.83-31.98 116.88-73.49 188.98-38.01 221.97s108.6 5.45 145.27-86.88c28.56-71.9 67.87-186.65 92.69-268.48l-86.59 78.72z" fill="url(#linear-gradient-10)"></path></g><path d="m683.67 766.12s-10.56-76.25-19.37-123.65c-10.95-58.9-66.77-74.68-98.35-20.82-33.6 57.31-50.26 101.29-77.47 153.95-24.98 48.36-45.14 67.56-74.81 65.52-46.96-3.22-65.74-7.27-71.56 11.93-4.87 16.07 37.35 35.99 33.87 43.44-1.62 3.47-7.6 3.08-13.6 2.22-3.08-.45-6.15-1.03-9.19-1.69-21.59-4.73-30.44-1.29-34.11 11.09-3.12 10.55 2.52 23.31 29.24 43.35 9.29 6.97 12.25 13.74-4.1 8.62-26.24-8.22-38.53 23.47 3.33 54.87 9.29 6.97 24.49 15.28 53.99 37.17 36 26.71 40.3 38.11 94.06 84.77 41.03 35.61 97.97 54.77 144.42 57.1 63.19 3.16 112.26-13.16 168-32.52 82.32-28.58 98.51-25.44 155.58-37.35 21.81-4.55 44.1-7.63 43.95-23.7-.1-10.67-8.24-18.86-17.02-24.6-3.38-2.21-1.64-7.47 2.38-7.18 22.14 1.57 51.76.2 53.25-18.02 1.37-16.72-20.59-28.48-39.67-35.49-3.92-1.44-3.16-7.17.99-7.56 13.19-1.25 26.52-5.09 28.7-15.29 4.67-21.83-27.86-29.2-48.87-52.11-20.39-22.23-32.43-40.21-38.32-92.68-5.83-51.84-11.65-94.69-18.79-165.92-6.71-66.95-53.72-82.77-95.51-23.79-50 70.57-88.12 122.73-88.12 122.73s-19.48-11.6-62.05-14.6l-.85.22z" fill="url(#linear-gradient-11)"></path><g clip-path="url(#clippath-3)"><ellipse cx="616.75" cy="1098.56" fill="url(#radial-gradient-2)" opacity=".39" rx="186.36" ry="179.2" transform="matrix(.0048869 -.99998806 .99998806 .0048869 -484.81 1709.95)"></ellipse><ellipse cx="672.44" cy="929.13" fill="url(#radial-gradient-3)" rx="220.06" ry="185.03"></ellipse><path d="m319.89 878.48c53.42 15.1 66.65 19.02 108 42.19 80.13 44.9 66.85 90.43 117.29 108.77 52.76 19.19 122.64 39.4 174.19 40.65 54.23 1.31 139.35-69.68 241.16-61.16 84.99 7.11 144 21.68 144 21.68l4.65 232.26-555.87 44.9-401.03-331.35 128.52-144 39.1 46.06z" fill="url(#linear-gradient-12)"></path></g><path d="m717.03 1066.7c-8.74-17.6-22.17-37.85-29.45-48.89-26.3-39.85-35.1-49.68-63.31-56.23l-1.11-.26c-28.21-6.55-47.65 9.69-75.77 26.15-11.41 6.68-22.47 16.69-38.07 28.64-22.99 17.61-15.31 43.17-3.54 60.44 26.98 39.59 44.58 53.98 76.74 62.28 32.17 8.29 68.13 4.99 111.05-16.31 19.01-9.43 36.33-29.87 23.45-55.81z" fill="#ffc300"></path><path d="m614.9 1299.65-167.39-66.87 56.7-141.95c18.44-46.15 70.98-68.7 117.13-50.26s68.7 70.98 50.26 117.13zm-123.23-85.83 104.27 41.65 44.09-110.39c11.48-28.75-2.56-61.48-31.31-72.96s-61.48 2.56-72.96 31.31z" fill="url(#linear-gradient-13)"></path><rect fill="url(#linear-gradient-14)" height="252.03" rx="30.49" transform="matrix(.92868015 .37088163 -.37088163 .92868015 509.32 -105.61)" width="252.03" x="403.19" y="1145.2"></rect><ellipse cx="598.68" cy="1070.66" fill="url(#radial-gradient-4)" opacity=".46" rx="59.24" ry="80.86" transform="matrix(.25325145 -.96740049 .96740049 .25325145 -588.7 1378.65)"></ellipse><ellipse cx="603.22" cy="1061.73" fill="#ffc300" rx="44.43" ry="74.35" transform="matrix(.22410067 -.974566 .974566 .22410067 -566.69 1411.66)"></ellipse><path d="m616.76 993.85s-2.19-.51-3.94-.92c-17.73-4.12-30.8 1.65-32.2 11.21-1.76 12.05 7.84 28.82 23.23 31.87.38.08.73.1 1.09.11.28.14.57.26.88.34 15.16 4.04 31.17-6.78 34.9-18.37 2.96-9.2-6.23-20.14-23.96-24.25z" fill="#210b40"></path><rect fill="url(#linear-gradient-15)" height="324" rx="42.43" width="835.73" y="1506.35"></rect><rect fill="url(#linear-gradient-16)" height="572.38" rx="116.95" transform="matrix(-1 0 0 -1 1905.5 3088.32)" width="233.9" x="835.8" y="1257.97"></rect><path d="m952.75 1282.97c50.7 0 91.95 41.25 91.95 91.95v338.49c0 50.7-41.25 91.95-91.95 91.95s-91.95-41.25-91.95-91.95v-338.49c0-50.7 41.25-91.95 91.95-91.95m0-25c-64.59 0-116.95 52.36-116.95 116.95v338.49c0 64.59 52.36 116.95 116.95 116.95s116.95-52.36 116.95-116.95v-338.49c0-64.59-52.36-116.95-116.95-116.95z" fill="url(#linear-gradient-17)"></path><circle cx="952.75" cy="1373.94" fill="url(#linear-gradient-18)" r="91.95"></circle><circle cx="238.5" cy="1675.12" fill="url(#linear-gradient-19)" r="39.14"></circle><circle cx="417.86" cy="1675.12" fill="url(#linear-gradient-20)" r="39.14"></circle><circle cx="597.22" cy="1675.12" fill="url(#linear-gradient-21)" r="39.14"></circle><path d="m183.83 1145.82-179.32 310.58c-12.82 22.2 3.2 49.95 28.84 49.95h358.63c25.64 0 41.66-27.75 28.84-49.95l-179.32-310.58c-12.82-22.2-44.86-22.2-57.68 0z" fill="url(#linear-gradient-22)"></path><path d="m715.56 934.41c-4.84 8.32-11.06 20.05-13.99 30.59s.2 15.36 5.52 18.92c5.32 3.57 10.07 3.02 17.61 4.86 8.01 1.95 12.1 3.44 16.83 5.37 9.03 3.68 17.32 1.2 20.91-11.91 4.36-15.89 4.32-23.16 4.46-34.37.19-14.25-5.62-23.1-20-27.01-14.53-3.95-26.49 5.22-31.34 13.54z" fill="url(#linear-gradient-23)"></path><circle cx="748.06" cy="947.04" fill="#fff" r="10.2"></circle><path d="m531.63 878.88c-4.84 8.32-11.06 20.05-13.99 30.59-2.94 10.54.2 15.36 5.52 18.92s10.07 3.02 17.61 4.86c8.01 1.95 12.1 3.44 16.83 5.37 9.03 3.68 17.32 1.2 20.91-11.91 4.36-15.89 4.32-23.16 4.46-34.37.19-14.25-5.62-23.1-20-27.01-14.53-3.95-26.49 5.22-31.34 13.54z" fill="url(#linear-gradient-24)"></path><circle cx="564.12" cy="891.52" fill="#fff" r="10.2"></circle><g clip-path="url(#clippath-4)"><ellipse cx="85.99" cy="417.26" fill="url(#radial-gradient-5)" rx="538.32" ry="485.45"></ellipse></g></svg>
+  <div style="font-style: italic; text-align: center;">
+    Kit<sup id="fnref:kit"><a class="footnote" href="#fn:kit" rel="footnote" role="doc-noteref">*</a></sup> likes building.
+  </div>
+</div>
+
+<p>The first step if you wish to contribute to an open-source project is to get the source code,
+manage to build it locally and execute it on your machine.</p>
+
+<p>For smaller projects, this is usually not very complicated, although — sometimes — installing the
+necessary development requirements can be tricky<sup id="fnref:1"><a href="#fn:1" class="footnote" rel="footnote" role="doc-noteref">1</a></sup>.
+Bigger projects often offer a “bootstrap” script that contains the necessary logic to fetch
+the sources, install dependencies and build the program/application.</p>
+
+<p>This is the case for <em>Firefox</em> and its <code class="language-plaintext highlighter-rouge">bootstrap.py</code> script.</p>
+
+<p>I followed the instructions in the <a href="https://firefox-source-docs.mozilla.org/setup/linux_build.html#bootstrap-a-copy-of-the-firefox-source-code">Firefox Source
+Docs</a>
+and ran the following commands in the terminal:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>curl <span class="nt">-LO</span> https://raw.githubusercontent.com/mozilla-firefox/firefox/refs/heads/main/python/mozboot/bin/bootstrap.py
+python3 bootstrap.py
+</code></pre></div></div>
+
+<p>The sources were pulled from <em>GitHub</em> and, finally, I was prompted to configure the build version.</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Please choose the version of Firefox you want to build:
+  1. Firefox for Desktop Artifact Mode [default]
+  2. Firefox for Desktop
+  3. GeckoView/Firefox for Android Artifact Mode
+  4. GeckoView/Firefox for Android
+  5. SpiderMonkey JavaScript engine
+</code></pre></div></div>
+
+<p>Per the <code class="language-plaintext highlighter-rouge">bootstrap.py</code> output:</p>
+
+<blockquote>
+  <p>Artifact builds download prebuilt C++ components rather than building them locally.
+Artifact builds are faster!</p>
+
+  <p>Artifact builds are recommended for people working on Firefox or Firefox for Android frontends, or
+the GeckoView Java API.
+They are unsuitable for those working on C++ code.</p>
+</blockquote>
+
+<p>For this first contact with the <em>Firefox</em> source code, I went with the default option (i.e. artifact
+mode).</p>
+
+<p>A new <code class="language-plaintext highlighter-rouge">firefox</code> directory was created and after entering it, I was ready to build and run <em>Firefox</em>.
+The commands are straightforward and self-explanatory, and I only needed to use <code class="language-plaintext highlighter-rouge">mach</code><sup id="fnref:2"><a href="#fn:2" class="footnote" rel="footnote" role="doc-noteref">2</a></sup>.</p>
+
+<p>I ran:</p>
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>./mach build
+./mach run
+</code></pre></div></div>
+<p>and that was it<sup id="fnref:3"><a href="#fn:3" class="footnote" rel="footnote" role="doc-noteref">3</a></sup>.</p>
+
+<p>A window running a locally built <em>Firefox Nightly</em> popped up on my screen and I could browse the
+web normally with all the latest features that the <em>Firefox</em> community has implemented.
+The bleeding edge of <em>Firefox</em> at my fingertips.</p>
+
+<div class="responsive-image " style="text-align: center">
+  
+  
+  <a href="/assets/images/2026-12-01-itdf-first-build.png" aria-label="Open photo: Firefox Nightly home page">
+    <picture>
+      <source type="image/avif" srcset="/assets/responsive/images/240.2026-12-01-itdf-first-build.png.avif 240w,
+/assets/responsive/images/400.2026-12-01-itdf-first-build.png.avif 400w,
+/assets/responsive/images/800.2026-12-01-itdf-first-build.png.avif 800w,
+/assets/responsive/images/1200.2026-12-01-itdf-first-build.png.avif 1200w,
+/assets/responsive/images/1596.2026-12-01-itdf-first-build.png.avif 1596w,
+" sizes="min(calc(100vw - 60px), 800px)"></source>
+
+      <img src="/assets/images/2026-12-01-itdf-first-build.png" alt="Firefox Nightly home page" loading="lazy">
+    </picture>
+  </a>
+
+  
+</div>
+
+<p>What’s next? Everything is set up to make some changes and observe their effects.</p>
+
+<p>Stay tuned.</p>
+<div class="footnotes" role="doc-endnotes">
+  <ol>
+    <li id="fn:1">
+      <p>For my projects I have settled on using <a href="https://gitlab.com/ckardaris/klisi/-/blob/main/flake.nix">Nix
+Flakes</a>, since I believe they solve
+most of the pain points. <a href="#fnref:1" class="reversefootnote" role="doc-backlink">↩</a></p>
+    </li>
+    <li id="fn:2">
+      <p><a href="https://firefox-source-docs.mozilla.org/mach/index.html">Mach</a> is a generic command
+dispatcher for the command line.
+During <em>Firefox</em> development it is used to build the project, lint the source code, run the
+tests and run the generated executable.
+It has many more subcommands that I have yet to explore. <a href="#fnref:2" class="reversefootnote" role="doc-backlink">↩</a></p>
+    </li>
+    <li id="fn:3">
+      <p>Shout-out to all the people who have worked to make sure that the “bootstrapping” process is
+smooth.
+Apart from some <em>Python</em> version inconsistencies, everything else went without any problem. <a href="#fnref:3" class="reversefootnote" role="doc-backlink">↩</a></p>
+    </li>
+  </ol>
+</div>
+
+
+<div class="call-to-action-separator"></div>
+<div class="call-to-action">
+<b>Did you like this post?</b><br>
+It is
+
+part
+
+of a series of posts that aim to explore the Firefox source code. Check them out
+<a href="/blog/tags/in-the-foxs-den">here</a>.</div>
+<div class="disclaimer">
+<sup id="fn:kit">*</sup>Kit is a trademark of Mozilla.org in the US and other countries.
+This is an unofficial blog not endorsed or sponsored by, or otherwise affiliated with, Mozilla.
+<a class="reversefootnote" href="#fnref:kit" role="doc-backlink">↩</a>
+</div>
+
+  </div>
+<div class="tags">
+    Tags:
+    
+      <a href="/blog/tags/in-the-foxs-den" class="tag">in-the-foxs-den</a>
+    
+      <a href="/blog/tags/programming" class="tag">programming</a>
+    
+  </div>
+  <div id="comments" class="comments comment-separator">
+  
+    <div class="top">
+     <span class="title">Comments:</span>
+     <a class="action" href="/blog/2026/12/01/itfd-first-build/comments.xml">feed</a>
+     <input type="checkbox" id="reply-" class="reply-input">
+     
+
+<noscript>
+    <a class="action reply-label" tabindex="0" href="mailto:blog@ckardaris.com?subject=Comment:%20In%20the%20Fox's%20Den:%20First%20build&amp;body=%23%20If%20you%20want%20extra%20security,%20you%20can%20encrypt%20this%20email%20using%20the%20public%20key%0A%23%20found%20at%20https://ckardaris.com/pgp-public-key.txt.%0A%23%20You%20can%20follow%20the%20replies%20to%20your%20comments%20by%20subscribing%20to%20your%20feed%20at%0A%23%20https://ckardaris.com/blog/user/%3Cname%3E/replies.xml%0A%23%20The%20feed%20is%20created%20after%20your%20first%20comment%20is%20posted.%0A%0Apost:%20/blog/2026/12/01/itfd-first-build%0A%23%20The%20name%20will%20be%20linked%20to%20your%20email%20address.%0A%23%20If%20you%20change%20your%20name,%20your%20old%20name%20will%20be%20replaced%20in%20all%20comments.%0Aname:%0A%23%20The%20password%20is%20used%20to%20authenticate%20against%20your%20email%20address.%0A%23%20The%20password%20is%20linked%20to%20your%20email%20address%20after%20your%20first%20comment.%0A%23%20After%20the%20first%20comment,%20you%20have%20to%20keep%20using%20the%20same%20password.%0A%23%20You%20may%20change%20or%20reset%20your%20password%20at%20https://ckardaris.com/blog/account.%0Apassword:%0Acomment:%20%7C-%0A%20%20%23%20The%20comment%20can%20be%20markdown%20text.%0A%20%20%23%20Write%20your%20comment%20under%20this%20line.%20Align%20it%20with%20the%20'%23'%20character.">add comment</a>
+</noscript>
+
+<label class="action reply-label hidden-no-js" tabindex="0" for="reply-">add comment</label>
+
+<form id="comment-form-" class="input-form">
+
+  <details>
+    <summary>Name or nickname</summary>
+    <span class="content">
+      The name will be linked to your email address.<br>
+      If you change your name, your old name will be replaced in all comments.<br>
+      All comment data will be automatically encrypted with the <a href="/pgp-public-key.txt">public key</a>.
+    </span>
+  </details>
+  <input type="text" id="username-" class="input" required>
+  <br>
+
+  <details>
+    <summary>Password</summary>
+    <span class="content">
+      The password is used to authenticate against your email address.<br>
+      The password is linked to your email address after your first comment.<br>
+      After the first comment, you have to keep using the same password.<br>
+      All comment data will be automatically encrypted with the <a href="/pgp-public-key.txt">public key</a>.<br>
+      You may change or reset your password at the <a href="/blog/account">account</a> page.
+    </span>
+  </details>
+  <input type="password" id="password-" class="input" required>
+  <input type="checkbox" id="eye-" class="eye-input">
+  <label for="eye-" tabindex="0" class="action">
+    <span class="eye"><svg height="1em" viewbox="0 0 512 512" width="1em" xmlns="http://www.w3.org/2000/svg"><circle cx="256" cy="256" r="64"></circle><path d="m394.82 141.18c-43.72-29.98-90.51-45.18-139.06-45.18-43.69 0-86.28 13-126.59 38.48-40.65 25.75-80.5 72.52-113.17 121.52 26.42 44 62.56 89.24 100.2 115.18 43.18 29.74 90.13 44.82 139.56 44.82 49 0 95.85-15.07 139.3-44.79 38.25-26.21 74.65-71.39 100.94-115.21-26.38-43.43-62.9-88.56-101.18-114.82zm-138.82 210.82a96 96 0 1 1 96-96 96.11 96.11 0 0 1 -96 96z"></path></svg></span>
+    <span class="eye-off"><svg height="1em" viewbox="0 0 512 512" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="m240.44.03h31.11v511.95h-31.11z" transform="matrix(.70710678 -.70710678 .70710678 .70710678 -106.04 256)"></path><path d="m259.34 192.09 60.57 60.57a64.07 64.07 0 0 0 -60.57-60.57z"></path><path d="m252.66 319.91-60.57-60.57a64.07 64.07 0 0 0 60.57 60.57z"></path><path d="m256 352a96 96 0 0 1 -92.6-121.34l-69.07-69.08c-28.21 25.84-55.09 59.56-78.33 94.42 26.42 44 62.56 89.24 100.2 115.18 43.18 29.74 90.13 44.82 139.56 44.82a233.47 233.47 0 0 0 79.24-13.8l-53.61-53.6a95.84 95.84 0 0 1 -25.39 3.4z"></path><path d="m256 160a96 96 0 0 1 92.6 121.34l70.66 70.66c29.15-26.25 56.07-61.56 76.74-96-26.38-43.43-62.9-88.56-101.18-114.82-43.72-29.98-90.51-45.18-139.06-45.18a222.92 222.92 0 0 0 -78.21 14.29l53.11 53.11a95.84 95.84 0 0 1 25.34-3.4z"></path></svg></span>
+  </label>
+  <br>
+
+  <details>
+    <summary>Comment</summary>
+    <span class="content">
+      The comment can be markdown text.<br>
+      All comment data will be automatically encrypted with the <a href="/pgp-public-key.txt">public key</a>.
+    </span>
+  </details>
+  <textarea id="comment-input-" class="input" required></textarea>
+  <div id="comment-markdown-" class="comment-markdown"></div>
+
+  <button type="button" id="comment-submit-" data-post-id="/blog/2026/12/01/itfd-first-build" data-post-title="In the Fox's Den: First build" class="comment-submit" tabindex="0">send comment via email</button>
+
+  <label class="action cancel-reply" tabindex="0" for="reply-" id="cancel-reply-label-">cancel</label>
+
+  <input type="checkbox" id="preview-" class="preview-input">
+  <label for="preview-" tabindex="0" class="action"></label>
+
+</form>
+
+    </div>
+  
+  <div class="content">
+    
+      No comments to show.
+    
+  </div>
+</div>
+
+<script>
+function loadScript(src) {
+    return new Promise((resolve, reject) => {
+        // Prevent loading the same script twice
+        if (document.querySelector(`script[src="${src}"]`)) {
+            resolve();
+            return;
+        }
+
+        const script = document.createElement('script');
+        script.src = src;
+        script.async = true;
+        script.onload = resolve;
+        script.onerror = reject;
+        document.head.appendChild(script);
+    });
+}
+
+</script>
+
+<script>
+async function encrypt(message) {
+    const publicKeyArmored = `-----BEGIN PGP PUBLIC KEY BLOCK-----
+
+mDMEafOVCxYJKwYBBAHaRw8BAQdAGyKlwYkI6yeyF0Ed0IDuni7rVgo0ahW1zTsR
+uPlmxgy0M2NrYXJkYXJpcy5naXRodWIuaW8gPGNrYXJkYXJpcy5naXRodWIuaW9A
+Z21haWwuY29tPoiQBBMWCgA4FiEEtA/U3xJPIjaDyJZkukzhBfqbYg4FAmnzlQsC
+GwMFCwkIBwIGFQoJCAsCBBYCAwECHgECF4AACgkQukzhBfqbYg5oFgD9HMY/VDlx
+M6D89Zyv6J9mmVjN+x7g7TPIbC8OzqesVr8A+gNY0+wBRE2x+Mfmfo9yZBMDSYCv
+sd3V1GOGj15sSIwAuDgEafOVCxIKKwYBBAGXVQEFAQEHQAddKQiYF6OuAwuQ6Lnq
+eaBGg7MNnIz5bOoens2nbwEEAwEIB4h4BBgWCgAgFiEEtA/U3xJPIjaDyJZkukzh
+BfqbYg4FAmnzlQsCGwwACgkQukzhBfqbYg4AJwD+OnMEWnhgZzXjcT0gcinFBRlw
+qZiu6SZ98WLshLfoHd8BAInF06SIr5FydltVpv373O/8GQNJRTR1VapfgfAmCR8L
+=Jj0J
+-----END PGP PUBLIC KEY BLOCK-----
+`.trim();
+
+    await loadScript('/openpgp.min.js');
+
+    return await window.openpgp.encrypt({
+        message: await openpgp.createMessage({ text: message }),
+        encryptionKeys: await window.openpgp.readKey({ armoredKey: publicKeyArmored })
+    });
+}
+
+</script>
+
+<script>
+document.querySelectorAll('.preview-input').forEach(el => {
+    const id = el.id.replace(/^preview-/, '');
+    const textarea = document.getElementById(`comment-input-${id}`);
+    const markdown = document.getElementById(`comment-markdown-${id}`);
+    el.addEventListener('change', async function() {
+        if (this.checked) {
+
+            await loadScript('/markdown-it.min.js');
+
+            const md = window.markdownit({ html: true });
+
+            textarea.style.display = "none";
+            markdown.style.display = "block";
+            markdown.innerHTML = md.render(textarea.value);
+        } else {
+            textarea.style.display = "block";
+            markdown.style.display = "none";
+        }
+    })
+});
+
+</script>
+
+<script>
+async function sendEmail(postId, postTitle, replyId = "") {
+    const form = document.getElementById(`comment-form-${replyId}`);
+    if (!form.checkValidity()) {
+        return;
+    }
+    const username = document.getElementById(`username-${replyId}`).value.trim();
+    const comment = document.getElementById(`comment-input-${replyId}`).value.trim();
+    const password = document.getElementById(`password-${replyId}`).value.trim();
+
+    const subject = `Comment: ${postTitle}`;
+    let data = `post: ${postId}`;
+    data += replyId ? `\nrepliesTo: ${replyId}` : "";
+    data += `
+name: ${username}
+password: ${password}
+comment: |-
+${comment.split('\n').map(line => "  " + line).join('\n')}
+`;
+    const encryptedData = await encrypt(data);
+
+    const body = `Your comment has been encrypted and is ready to be submitted.
+You can follow the replies to your comments by subscribing to your feed at
+https://ckardaris.com/blog/user/${username}/replies.xml
+The feed is created after your first comment is posted.
+Please do not edit the following lines.
+
+${encryptedData}
+`;
+
+    const mailto = "mailto:blog@ckardaris.com?subject=" + encodeURIComponent(subject) + "&Whatever&body=" + encodeURIComponent(body);
+    window.open(mailto, "_blank");
+}
+
+// Register on-click callback for the comment submit buttons.
+document.querySelectorAll(".comment-submit").forEach(el => {
+    el.addEventListener("click", e => {
+        sendEmail(
+            e.currentTarget.dataset.postId,
+            e.currentTarget.dataset.postTitle,
+            e.currentTarget.id.replace("comment-submit-", "")
+        )
+    });
+})
+
+</script>
+
+<script>
+document.querySelectorAll('.eye-input').forEach(el => {
+    el.addEventListener('change', function() {
+        this.previousElementSibling.type = this.checked ? 'text' : 'password';
+    })
+});
+
+</script>
+
+<style>
+
+
+</style>
+
+
+
+  <a class="u-url" href="/blog/2026/12/01/itfd-first-build.html" hidden></a>
+</article>
+
+<script>
+// https://remarkablemark.org/blog/2021/06/01/add-copy-code-to-clipboard-button-to-jeyll-site/
+document.querySelectorAll('pre.highlight').forEach(codeBlock => {
+    var copyButton = document.createElement('button');
+    copyButton.type = 'button';
+    copyButton.ariaLabel = 'Copy code to clipboard';
+    copyButton.innerText = 'Copy';
+
+    codeBlock.append(copyButton);
+
+    copyButton.addEventListener('click', function() {
+        var code = codeBlock.querySelector('code').innerText.trim();
+        window.navigator.clipboard.writeText(code);
+
+        copyButton.innerText = 'Copied';
+
+        setTimeout(function() {
+            copyButton.blur();
+            setTimeout(function() {
+                copyButton.innerText = 'Copy';
+            }, 250);
+        }, 4000);
+    });
+});
+
+</script>
+
+
+  </div>
+</main>
+
+<script>
+// Unhide all elements that require JS to work properly.
+document.querySelectorAll('.hidden-no-js').forEach(el => {
+    el.classList.remove('hidden-no-js');
+});
+
+</script>
+
+</body>
+</html>
