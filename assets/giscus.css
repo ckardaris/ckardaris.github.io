@@ -121,4 +121,8 @@ main * {
   box-shadow: none !important;
 }
 
+.gsc-left-header em {
+  display: none;
+}
+
 /*# sourceMappingURL=giscus.css.map */
