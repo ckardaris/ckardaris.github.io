@@ -66,6 +66,14 @@ scripts:
       - python
 
 contributions:
+  - name: Firefox
+    archived: false
+    description: Mozilla Firefox, or simply Firefox, is a free and open-source web browser.
+    url: https://github.com/search?q=repo:mozilla-firefox/firefox+author:ckardaris&type=commits
+    svg: firefox.svg
+    technologies:
+      - js
+
   - name: NeoMutt
     archived: false
     description: NeoMutt is a command line mail reader (or MUA). It’s a fork of Mutt with added features.
