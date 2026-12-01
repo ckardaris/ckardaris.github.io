@@ -7,8 +7,8 @@ description: My website comments setup using email as the backend.
 
 <div class="call-to-action">
 Update 2026-12-01:<br>
-Due to insufficient encouragement (i.e. low amount of comments via email), I have decided to abandon
-this experiment and try a different approach using giscus.
+Due to insufficient encouragement (i.e. low number of comments via email — just the one), I have
+decided to abandon this experiment and try a different approach using giscus.
 </div>
 
 Not all blogs support commenting.
