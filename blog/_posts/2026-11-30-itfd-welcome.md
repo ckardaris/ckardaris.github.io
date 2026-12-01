@@ -34,7 +34,7 @@ directly affect your success rate with some codebases compared to others.
 
 For me, these two questions have lately found a point of confluence.
 
-> Firefox
+> Firefox.
 
 I have been using Firefox as my main browser for many years now and I would like to contribute to
 it, but how do I approach this? Am I good enough to tackle this problem?
