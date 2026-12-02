@@ -378,7 +378,8 @@ h3 {
   margin-top: 22.5px;
   padding: 15px 7.5px;
   background-color: #f4eddc;
-  border: 0.15em solid #914d08;
+  border: 0.2em solid #914d08;
+  border-radius: 0.25em;
 }
 
 .disclaimer {
