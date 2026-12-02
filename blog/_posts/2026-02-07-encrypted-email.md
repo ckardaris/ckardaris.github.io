@@ -6,7 +6,7 @@ description: How to receive encrypted messages via emails with openPGP.js
 ---
 
 In my previous post, I described how I implemented an asynchronous, [email-based comment system]({%
-post_url 2026-01-22-my-comments-run-on-email %}) for this blog that runs without a true backend.
+post_url blog/2026-01-22-my-comments-run-on-email %}) for this blog that runs without a true backend.
 Every comment is an email sent to a specified address.
 After each email is processed, all information is stored publicly in a GitHub repository.
 

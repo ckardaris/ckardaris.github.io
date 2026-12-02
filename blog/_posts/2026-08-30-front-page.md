@@ -22,7 +22,7 @@ itself and it is worth doing, even if the audience is not there.
 
 It is true, though, that it feels nice when people accept what you are offering.
 And two days ago, I finally got my first breakthrough.
-I shared my [last post]({% post_url 2026-08-28-keyboard-driven-guis %}) on Hacker News and it
+I shared my [last post]({% post_url blog/2026-08-28-keyboard-driven-guis %}) on Hacker News and it
 reached the [front page](https://news.ycombinator.com/front?day=2026-08-28).
 
 I admit it was satisfying to see that a lot of people approved of the message and wanted to share

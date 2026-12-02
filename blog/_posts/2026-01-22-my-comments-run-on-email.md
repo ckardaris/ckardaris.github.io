@@ -26,7 +26,7 @@ fitting --- especially for blog posts --- when the actual post and the readers' 
 together.
 
 With that in mind, and feeling the urge to [hack a little more on my website]({% post_url
-2026-01-10-techrastination %}), during the past weekend I set out to add support for comments in
+blog/2026-01-10-techrastination %}), during the past weekend I set out to add support for comments in
 this blog.
 
 Doing so in a static blog poses a big **challenge**.
