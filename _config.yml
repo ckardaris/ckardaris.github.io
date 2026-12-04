@@ -97,3 +97,4 @@ tag_page_data:
 feed:
   title: "Charalampos Kardaris' blog"
   author: Charalampos Kardaris
+  posts_limit: 500
