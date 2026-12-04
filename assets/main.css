@@ -443,6 +443,10 @@ h3 {
 /**
  *  Comments
  */
+#avoid-giscus-msg {
+  margin-bottom: 0.5em;
+}
+
 .comment-separator {
   border-top: 1px solid #e8e8e8;
 }
