@@ -1,6 +1,6 @@
 ---
 layout: post
-title: std::cout << "Goodbye Meeting C++. Hello C++ Community.";
+title: Goodbye Meeting C++. Hello C++ Community.
 tags: trip
 description: Trip report from Meeting C++ 2025
 ---

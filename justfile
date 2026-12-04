@@ -41,6 +41,9 @@ build: image svg
     podman run --security-opt label=disable --rm -v ${PWD}:/app ${IMAGE} \
         bundle exec jekyll build
 
+sync-discussions:
+    ./_scripts/sync-discussions.sh
+
 deploy:
     ./_scripts/deploy.sh
 

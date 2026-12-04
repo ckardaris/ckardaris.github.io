@@ -1,9 +1,16 @@
+# Calls Jekyll's own `smartify` Liquid filter, so it tracks Jekyll changes.
+# Docs: https://jekyllrb.com/docs/liquid/filters/
+smartify = Liquid::Template.parse("{{ title | smartify }}")
+
 Jekyll::Hooks.register :site, :post_read do |site|
   map = {}
 
   site.posts.each do |post|
     map[post.id] = {}
-    map[post.id]["title"] = post.data["title"]
+    # smartify reads the site from the Liquid context: it calls
+    # @context.registers[:site].find_converter_instance(...) to get the SmartyPants converter.
+    # Without registers: { site: site }, that lookup hits nil and raises NoMethodError.
+    map[post.id]["title"] = smartify.render({ "title" => post.data["title"] }, registers: { site: site }).strip
     map[post.id]["date"] = post.data["date"]
   end
 

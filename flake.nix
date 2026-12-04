@@ -10,14 +10,15 @@
       devShells.${system}.default = pkgs.mkShell {
         IMAGE = "localhost/ckardaris.com";
         buildInputs = with pkgs; [
+          fd
+          github-cli
+          just
           python313
-          python313Packages.pyyaml
           python313Packages.feedgen
           python313Packages.markdown
+          python313Packages.pyyaml
           ruff
-          fd
           svgcleaner
-          just
         ];
       };
     };
