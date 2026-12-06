@@ -27,7 +27,7 @@ projects:
     flatpak:
       available: true
       metainfo: https://gitlab.com/ckardaris/klisi/-/raw/main/resources/share/metainfo/com.ckardaris.Klisi.metainfo.xml
-      flathub: https://flathub.org/en/apps/com.ckardaris.Klisi/install
+      flathub: https://flathub.org/en/apps/com.ckardaris.Klisi
     technologies:
       - clojure
       - gtk
