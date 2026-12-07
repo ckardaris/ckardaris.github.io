@@ -4,6 +4,14 @@ title: About
 permalink: /about/
 description: Hi, I'm Charalampos Kardaris and this is some information about me.
 ---
+
+<div id="avatar">
+{% include responsive-image.html
+    path="/images/avatar.png"
+    alt="My personal avatar"
+%}
+</div>
+
 Hi! My name is Charalampos Kardaris.
 
 I am a computer engineer from Greece. I graduated from the [National Technical
