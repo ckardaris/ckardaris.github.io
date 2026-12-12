@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://ckardaris.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://ckardaris.com/" rel="alternate" type="text/html" /><updated>2026-12-11T16:47:18+00:00</updated><id>https://ckardaris.com/feed.xml</id><title type="html">Charalampos Kardaris’ blog</title><author><name>Charalampos Kardaris</name></author><entry><title type="html">In the Fox’s Den: One small step</title><link href="https://ckardaris.com/blog/2026/12/02/itfd-one-small-step.html" rel="alternate" type="text/html" title="In the Fox’s Den: One small step" /><published>2026-12-02T00:00:00+00:00</published><updated>2026-12-02T00:00:00+00:00</updated><id>https://ckardaris.com/blog/2026/12/02/itfd-one-small-step</id><content type="html" xml:base="https://ckardaris.com/blog/2026/12/02/itfd-one-small-step.html"><![CDATA[<p>Another day, another post.
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://ckardaris.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://ckardaris.com/" rel="alternate" type="text/html" /><updated>2026-12-12T21:31:50+00:00</updated><id>https://ckardaris.com/feed.xml</id><title type="html">Charalampos Kardaris’ blog</title><author><name>Charalampos Kardaris</name></author><entry><title type="html">In the Fox’s Den: One small step</title><link href="https://ckardaris.com/blog/2026/12/02/itfd-one-small-step.html" rel="alternate" type="text/html" title="In the Fox’s Den: One small step" /><published>2026-12-02T00:00:00+00:00</published><updated>2026-12-02T00:00:00+00:00</updated><id>https://ckardaris.com/blog/2026/12/02/itfd-one-small-step</id><content type="html" xml:base="https://ckardaris.com/blog/2026/12/02/itfd-one-small-step.html"><![CDATA[<p>Another day, another post.
 I won’t be able to keep up this pace for long.</p>
 
 <p>In the <a href="/blog/2026/12/01/itfd-first-build.html">last post</a> of this <a href="/blog/tags/in-the-foxs-den">series</a> I mentioned that the first important step when
@@ -37,7 +37,9 @@ My first thought was the “About” dialog.</p>
 <div class="responsive-image " style="text-align: center">
   
   
+  
   <a href="/assets/images/2026-12-02-itfd-one-small-step-1.png" aria-label="Open photo: Firefox Nightly about page before change">
+  
     <picture>
       <source type="image/avif" srcset="/assets/responsive/images/240.2026-12-02-itfd-one-small-step-1.png.avif 240w,
 /assets/responsive/images/400.2026-12-02-itfd-one-small-step-1.png.avif 400w,
@@ -46,7 +48,9 @@ My first thought was the “About” dialog.</p>
 
       <img src="/assets/images/2026-12-02-itfd-one-small-step-1.png" alt="Firefox Nightly about page before change" />
     </picture>
+  
   </a>
+  
 
   
 </div>
@@ -74,7 +78,9 @@ After the usual ceremony of <code class="language-plaintext highlighter-rouge">.
 <div class="responsive-image " style="text-align: center">
   
   
+  
   <a href="/assets/images/2026-12-02-itfd-one-small-step-2.png" aria-label="Open photo: Firefox Nightly about page after change">
+  
     <picture>
       <source type="image/avif" srcset="/assets/responsive/images/240.2026-12-02-itfd-one-small-step-2.png.avif 240w,
 /assets/responsive/images/400.2026-12-02-itfd-one-small-step-2.png.avif 400w,
@@ -83,7 +89,9 @@ After the usual ceremony of <code class="language-plaintext highlighter-rouge">.
 
       <img src="/assets/images/2026-12-02-itfd-one-small-step-2.png" alt="Firefox Nightly about page after change" />
     </picture>
+  
   </a>
+  
 
   
 </div>
@@ -227,7 +235,9 @@ The bleeding edge of <em>Firefox</em> at my fingertips.</p>
 <div class="responsive-image " style="text-align: center">
   
   
+  
   <a href="/assets/images/2026-12-01-itdf-first-build.png" aria-label="Open photo: Firefox Nightly home page">
+  
     <picture>
       <source type="image/avif" srcset="/assets/responsive/images/240.2026-12-01-itdf-first-build.png.avif 240w,
 /assets/responsive/images/400.2026-12-01-itdf-first-build.png.avif 400w,
@@ -238,7 +248,9 @@ The bleeding edge of <em>Firefox</em> at my fingertips.</p>
 
       <img src="/assets/images/2026-12-01-itdf-first-build.png" alt="Firefox Nightly home page" />
     </picture>
+  
   </a>
+  
 
   
 </div>
@@ -1648,7 +1660,9 @@ attend.</li>
 <div class="responsive-image " style="text-align: center">
   
   
+  
   <a href="/assets/images/2024-11-17-meeting-cpp-tshirt.jpg" aria-label="Open photo: meeting C++ 2025 t-shirt">
+  
     <picture>
       <source type="image/avif" srcset="/assets/responsive/images/240.2024-11-17-meeting-cpp-tshirt.jpg.avif 240w,
 /assets/responsive/images/400.2024-11-17-meeting-cpp-tshirt.jpg.avif 400w,
@@ -1661,7 +1675,9 @@ attend.</li>
 
       <img src="/assets/images/2024-11-17-meeting-cpp-tshirt.jpg" alt="meeting C++ 2025 t-shirt" />
     </picture>
+  
   </a>
+  
 
   
 </div>
@@ -1904,7 +1920,9 @@ work as I wanted. I put my photos in a single column and called it a day.</p>
 <div class="responsive-image " style="text-align: center">
   
   
+  
   <a href="/assets/images/2024-05-06-chatgpt-stories-helping-a-ruby-ignorant-0.png" aria-label="Open photo: Single column photo gallery">
+  
     <picture>
       <source type="image/avif" srcset="/assets/responsive/images/240.2024-05-06-chatgpt-stories-helping-a-ruby-ignorant-0.png.avif 240w,
 /assets/responsive/images/400.2024-05-06-chatgpt-stories-helping-a-ruby-ignorant-0.png.avif 400w,
@@ -1913,7 +1931,9 @@ work as I wanted. I put my photos in a single column and called it a day.</p>
 
       <img src="/assets/images/2024-05-06-chatgpt-stories-helping-a-ruby-ignorant-0.png" alt="Single column photo gallery" loading="eager" />
     </picture>
+  
   </a>
+  
 
   
 </div>
@@ -1952,7 +1972,9 @@ photo gallery. I even added captions to all the photos. Cool!</p>
 <div class="responsive-image " style="text-align: center">
   
   
+  
   <a href="/assets/images/2024-05-06-chatgpt-stories-helping-a-ruby-ignorant-1.png" aria-label="Open photo: Grid gallery">
+  
     <picture>
       <source type="image/avif" srcset="/assets/responsive/images/240.2024-05-06-chatgpt-stories-helping-a-ruby-ignorant-1.png.avif 240w,
 /assets/responsive/images/400.2024-05-06-chatgpt-stories-helping-a-ruby-ignorant-1.png.avif 400w,
@@ -1961,7 +1983,9 @@ photo gallery. I even added captions to all the photos. Cool!</p>
 
       <img src="/assets/images/2024-05-06-chatgpt-stories-helping-a-ruby-ignorant-1.png" alt="Grid gallery" />
     </picture>
+  
   </a>
+  
 
   
 </div>
@@ -2083,7 +2107,9 @@ changes.</p>
 <div class="responsive-image " style="text-align: center">
   
   
+  
   <a href="/assets/images/2024-05-06-chatgpt-stories-helping-a-ruby-ignorant-2.png" aria-label="Open photo: Photo page">
+  
     <picture>
       <source type="image/avif" srcset="/assets/responsive/images/240.2024-05-06-chatgpt-stories-helping-a-ruby-ignorant-2.png.avif 240w,
 /assets/responsive/images/400.2024-05-06-chatgpt-stories-helping-a-ruby-ignorant-2.png.avif 400w,
@@ -2092,7 +2118,9 @@ changes.</p>
 
       <img src="/assets/images/2024-05-06-chatgpt-stories-helping-a-ruby-ignorant-2.png" alt="Photo page" />
     </picture>
+  
   </a>
+  
 
   
 </div>
