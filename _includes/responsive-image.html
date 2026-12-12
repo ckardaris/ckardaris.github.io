@@ -8,7 +8,9 @@
   {% else %}
     {% assign href = "/assets" | append: include.path %}
   {% endif %}
+  {% unless include.noclick %}
   <a href="{{ href }}" aria-label="Open photo: {{ include.alt }}">
+  {% endunless %}
     <picture {% if include.img_class %} class="{{include.img_class}}" {% endif %} >
       <source type="image/avif"
         {% assign include_file = "responsive" | append: include.path | append: "/srcset" %}
@@ -35,7 +37,9 @@
         {% if include.loading %} loading="{{ include.loading }}" {% endif %}
       >
     </picture>
+  {% unless include.noclick %}
   </a>
+  {% endunless %}
 
   {% if include.caption %}
     <div class="photo-caption" style="text-align: center;">

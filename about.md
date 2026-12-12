@@ -9,6 +9,7 @@ description: Hi, I'm Charalampos Kardaris and this is some information about me.
 {% include responsive-image.html
     path="/images/avatar.png"
     alt="My personal avatar"
+    noclick=true
 %}
 </div>
 
