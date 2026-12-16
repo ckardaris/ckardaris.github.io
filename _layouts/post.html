@@ -31,6 +31,19 @@ on
 </article>
 
 <div id="comments">Comments:</div>
+
+<div id="other-discussions">
+{% if page.other_discussions %}
+{% capture content_md %}
+> You can see other discussions about this post on:
+  {% for discussion in page.other_discussions -%}
+  > - [{{ discussion[0] }}]({{ discussion[1] }})
+  {% endfor -%}
+{% endcapture %}
+{{content_md | markdownify}}
+{% endif %}
+</div>
+
 <noscript>
 JavaScript is disabled. You can react and participate in the discussion directly on
 <a target="_blank" href="https://github.com/ckardaris/ckardaris.github.io/discussions?discussions_q={{page.title | smartify | sha1}}">GitHub</a>.

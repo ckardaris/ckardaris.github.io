@@ -3,11 +3,10 @@ layout: post
 title: GUIs should be fully keyboard-driven
 tags: programming
 description: GUI applications should be fully driven by the keyboard using shortcuts
----
-
-This post has made it to the Hacker News front page.
-See the [discussion](https://news.ycombinator.com/item?id=49479837).
-
+other_discussions: {
+    "Hacker News": "https://news.ycombinator.com/item?id=49479837",
+    "Lobsters": "https://lobste.rs/s/qlpiur/guis_should_be_fully_keyboard_driven"
+}
 ---
 
 Last week I came across a [post on *Hacker
